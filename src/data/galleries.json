@@ -1,6 +1,7 @@
 [
     {
         "slug": "turniej-deluxe-ski-jump-2",
+        "eventSlug": "turniej-deluxe-ski-jump-2",
         "title": "Turniej Deluxe Ski Jump #2",
         "description": "Drugi turniej Deluxe Ski Jump w Chojnicach – powrót na wirtualne skocznie z Minoturem w Komnacie Kości. Zobacz zdjęcia ze wspólnego grania w kultowe skoki narciarskie i rywalizacji o każdy metr!",
         "images": [
@@ -24,17 +25,24 @@
         ]
     },
     {
-        "slug": "otwarte-sesje-rpg-16",
-        "eventSlug": "otwarte-sesje-rpg-z-minoturem-16",
-        "title": "Otwarte Sesje RPG #16",
-        "description": "Otwarte Sesje RPG #16 w Chojnicach – zdjęcia ze spotkania z grami fabularnymi organizowanego przez Minotura w Komnacie Kości.",
+        "slug": "otwarte-sesje-rpg-18",
+        "eventSlug": "otwarte-sesje-rpg-z-minoturem-18",
+        "title": "Otwarte Sesje RPG #18",
+        "description": "Otwarte Sesje RPG #18 w Chojnicach – zdjęcia ze spotkania z grami fabularnymi organizowanego przez Minotura w Komnacie Kości.",
+        "images": []
+    },
+    {
+        "slug": "otwarte-sesje-rpg-17",
+        "eventSlug": "otwarte-sesje-rpg-z-minoturem-17",
+        "title": "Otwarte Sesje RPG #17",
+        "description": "Otwarte Sesje RPG #17 w Chojnicach – zdjęcia ze spotkania z grami fabularnymi organizowanego przez Minotura w Komnacie Kości.",
         "images": [
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327-1.webp",
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327-2.webp",
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327-3.webp",
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327-4.webp",
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327-5.webp",
-            "/assets/images/galleries/otwarte-sesje-rpg-16/signal-2026-11-24-09-17-36-327.webp"
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327-1.webp",
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327-2.webp",
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327-3.webp",
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327-4.webp",
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327-5.webp",
+            "/assets/images/galleries/otwarte-sesje-rpg-17/signal-2026-11-24-09-17-36-327.webp"
         ]
     },
     {
@@ -58,6 +66,13 @@
             "/assets/images/galleries/turniej-quake-3/zz_IMG20261113212243.heic.webp",
             "/assets/images/galleries/turniej-quake-3/zz_IMG20261113212303.heic.webp"
         ]
+    },
+    {
+        "slug": "otwarte-sesje-rpg-16",
+        "eventSlug": "otwarte-sesje-rpg-z-minoturem-16",
+        "title": "Otwarte Sesje RPG #16",
+        "description": "Otwarte Sesje RPG #16 w Chojnicach – kolejna odsłona spotkań z grami fabularnymi organizowanych przez Minotura w Komnacie Kości. Galeria z wydarzenia dla osób rozpoczynających przygodę z RPG i doświadczonych graczy.",
+        "images": []
     },
     {
         "slug": "otwarte-sesje-rpg-15",
