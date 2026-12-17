@@ -4,7 +4,11 @@
 
         <div class="gallery-list-grid">
             <article v-for="gallery in galleries" :key="gallery.slug" class="gallery-card">
-                <RouterLink :to="`/galeria/${gallery.slug}`" class="gallery-card-link">
+                <RouterLink
+                    :to="`/galeria/${gallery.slug}`"
+                    class="gallery-card-link"
+                    :class="{ 'gallery-empty': gallery.images?.length == 0 }"
+                >
                     <Picture
                         v-if="gallery.images?.length"
                         :src="gallery.images[0]"
@@ -74,6 +78,10 @@ h1 {
     display: grid;
     color: inherit;
     text-decoration: none;
+
+    &.gallery-empty {
+        height: 100%;
+    }
 }
 
 .gallery-card-body {
