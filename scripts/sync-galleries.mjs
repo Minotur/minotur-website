@@ -13,8 +13,8 @@ const galleriesDirPath = path.join(rootDir, "src/assets/images/galleries");
 const galleryImageBasePath = "/assets/images/galleries";
 
 const convertibleExtensions = new Set([".jpg", ".jpeg", ".png", ".avif", ".gif", ".tif", ".tiff"]);
-const maxDimension = 1600;
-const webpQuality = 75;
+const maxDimension = 2500;
+const webpQuality = 80;
 
 async function optimizeExistingWebp(filePath) {
     const metadata = await sharp(filePath).metadata();
